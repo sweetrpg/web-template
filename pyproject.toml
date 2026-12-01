@@ -43,7 +43,7 @@ dependencies = [
     "sentry-sdk[flask]",
     "SQLAlchemy",
     "sweetrpg-db",
-    "sweetrpg-web-core",
+    "sweetrpg-web-core>=0.2.2",
     "sweetrpg-client",
     "urllib3",
 ]
