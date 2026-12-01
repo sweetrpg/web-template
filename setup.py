@@ -18,7 +18,7 @@ setup(
         "sentry-sdk",
         "analytics-python<2.0",
         "sweetrpg-db",
-        "sweetrpg-web-core",
+        "sweetrpg-web-core>=0.2.2",
         "sweetrpg-COMPONENT-model",
         "sweetrpg-client"
     ],
